@@ -1,0 +1,21 @@
+#list
+employees=['Nancy','Khakuva','Nellah','Isigah']
+print(employees[3])
+employees[2]='Mophat'
+print(employees)
+#tuple
+fruits=('orange','pinapple','banana','tomato')
+print(fruits)
+print(fruits[2])
+#fruits[1]='berry'
+print(fruits)
+#set
+schools={'MMU','KU','JKUAT'}
+print(schools)
+#dictionary
+students={
+    'name':'Nancy',
+    'age':30,
+    'gender':'Female'
+}
+print(students)
